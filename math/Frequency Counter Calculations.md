@@ -86,14 +86,16 @@ $$
 10₁₀ = 1010₂ → Q3 = 1, Q1 = 1.
 
 $$
-\mathrm{R10} = \mathrm{Q3} \land \mathrm{Q1}
+\mathrm{CLR}_{\mathrm{ALL}} = (\mathrm{Q1} \land \mathrm{Q3}) \lor \mathrm{RST}
 $$
 
 $$
-\mathrm{CLR}_{\mathrm{ALL}} = \mathrm{R10} \lor \mathrm{RST}
+\mathrm{R10} = \mathrm{Q1} \land \mathrm{Q3}
 $$
 
-[Схема Digital](3.%20Decade%20Counter%20Reset/3.1%20Circuit%20-%20Decade%20Counter%20Reset.dig)
+[Схема Digital](3.%20Decade%20Counter%20Reset/3.1%20Circuit%20-%20Decade%20Counter%20Reset.dig) · [Таблиця істинності](3.%20Decade%20Counter%20Reset/3.2%20Truth%20Table%20-%20Decade%20Counter%20Reset.png) · [Формули](3.%20Decade%20Counter%20Reset/3.5%20Minimized%20Formulas%20-%20Decade%20Counter%20Reset.png) · [Результат тесту](3.%20Decade%20Counter%20Reset/3.6%20Test%20Result%20-%20Decade%20Counter%20Reset.png)
+
+Карти Карно - [R10](3.%20Decade%20Counter%20Reset/3.3%20Karnaugh%20Map%20-%20Number%2010%20Detection.png), [CLR_ALL](3.%20Decade%20Counter%20Reset/3.4%20Karnaugh%20Map%20-%20Master%20Reset.png)
 
 ## 5. Тривалість імпульсів 74HC123
 

@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='utf-8'?>
+<circuit>
+  <version>2</version>
+  <attributes>
+    <entry>
+      <string>Description</string>
+      <string>Display Latch and Counter Reset</string>
+    </entry>
+  </attributes>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>GATE</string>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="120" />
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>G_PREV</string>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="180" />
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>LE_PREV</string>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="300" />
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes />
+      <pos x="200" y="120" />
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="120" />
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes />
+      <pos x="440" y="220" />
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="540" y="260" />
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>LE_P</string>
+        </entry>
+      </elementAttributes>
+      <pos x="680" y="140" />
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>LE_N</string>
+        </entry>
+      </elementAttributes>
+      <pos x="680" y="220" />
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>RST_P</string>
+        </entry>
+      </elementAttributes>
+      <pos x="680" y="280" />
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Sequence test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>GATE G_PREV LE_PREV LE_P LE_N RST_P
+0 0 0 0 1 0
+0 0 1 0 1 1
+0 1 0 1 0 0
+0 1 1 1 0 0
+1 0 0 0 1 0
+1 0 1 0 1 1
+1 1 0 0 1 0
+1 1 1 0 1 1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="360" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Count enable</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="104" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Previous gate state</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="164" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Previous latch state</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="284" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Display latch pulse</string>
+        </entry>
+      </elementAttributes>
+      <pos x="900" y="124" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Inverted latch pulse</string>
+        </entry>
+      </elementAttributes>
+      <pos x="900" y="204" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Counter reset pulse</string>
+        </entry>
+      </elementAttributes>
+      <pos x="900" y="264" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>2. Display Latch and Counter Reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="-40" />
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="120" y="120" />
+      <p2 x="200" y="120" />
+    </wire>
+    <wire>
+      <p1 x="120" y="180" />
+      <p2 x="260" y="180" />
+    </wire>
+    <wire>
+      <p1 x="120" y="300" />
+      <p2 x="540" y="300" />
+    </wire>
+    <wire>
+      <p1 x="240" y="120" />
+      <p2 x="280" y="120" />
+    </wire>
+    <wire>
+      <p1 x="260" y="160" />
+      <p2 x="260" y="180" />
+    </wire>
+    <wire>
+      <p1 x="260" y="160" />
+      <p2 x="280" y="160" />
+    </wire>
+    <wire>
+      <p1 x="360" y="140" />
+      <p2 x="400" y="140" />
+    </wire>
+    <wire>
+      <p1 x="400" y="140" />
+      <p2 x="400" y="220" />
+    </wire>
+    <wire>
+      <p1 x="400" y="140" />
+      <p2 x="680" y="140" />
+    </wire>
+    <wire>
+      <p1 x="400" y="220" />
+      <p2 x="440" y="220" />
+    </wire>
+    <wire>
+      <p1 x="480" y="220" />
+      <p2 x="520" y="220" />
+    </wire>
+    <wire>
+      <p1 x="520" y="220" />
+      <p2 x="520" y="260" />
+    </wire>
+    <wire>
+      <p1 x="520" y="220" />
+      <p2 x="680" y="220" />
+    </wire>
+    <wire>
+      <p1 x="520" y="260" />
+      <p2 x="540" y="260" />
+    </wire>
+    <wire>
+      <p1 x="620" y="280" />
+      <p2 x="680" y="280" />
+    </wire>
+  </wires>
+</circuit>

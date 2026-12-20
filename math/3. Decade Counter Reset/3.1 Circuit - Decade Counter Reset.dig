@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<circuit>
+  <version>2</version>
+  <attributes>
+    <entry>
+      <string>Description</string>
+      <string>Decade Counter Reset</string>
+    </entry>
+  </attributes>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>RST</string>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="100" />
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Q3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="180" />
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Q1</string>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="240" />
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="240" y="180" />
+    </visualElement>
+    <visualElement>
+      <elementName>Or</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="400" y="100" />
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>CLR_ALL</string>
+        </entry>
+      </elementAttributes>
+      <pos x="540" y="120" />
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>R10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="540" y="200" />
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Reset test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>RST Q3 Q1 R10 CLR_ALL
+0 0 0 0 0
+0 0 1 0 0
+0 1 0 0 0
+0 1 1 1 1
+1 0 0 0 1
+1 0 1 0 1
+1 1 0 0 1
+1 1 1 1 1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="300" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>External reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="84" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Bit 3 (weight 8)</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="164" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Bit 1 (weight 2)</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="224" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Master reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="760" y="104" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Number 10 detection</string>
+        </entry>
+      </elementAttributes>
+      <pos x="760" y="184" />
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>3. Decade Counter Reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="-40" />
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="120" y="100" />
+      <p2 x="400" y="100" />
+    </wire>
+    <wire>
+      <p1 x="120" y="180" />
+      <p2 x="240" y="180" />
+    </wire>
+    <wire>
+      <p1 x="120" y="240" />
+      <p2 x="220" y="240" />
+    </wire>
+    <wire>
+      <p1 x="220" y="220" />
+      <p2 x="220" y="240" />
+    </wire>
+    <wire>
+      <p1 x="220" y="220" />
+      <p2 x="240" y="220" />
+    </wire>
+    <wire>
+      <p1 x="320" y="200" />
+      <p2 x="360" y="200" />
+    </wire>
+    <wire>
+      <p1 x="360" y="140" />
+      <p2 x="360" y="200" />
+    </wire>
+    <wire>
+      <p1 x="360" y="140" />
+      <p2 x="400" y="140" />
+    </wire>
+    <wire>
+      <p1 x="360" y="200" />
+      <p2 x="540" y="200" />
+    </wire>
+    <wire>
+      <p1 x="480" y="120" />
+      <p2 x="540" y="120" />
+    </wire>
+  </wires>
+</circuit>

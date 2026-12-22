@@ -63,8 +63,8 @@ Arduino генерує тестовий сигнал і паралельно в�
 
 ## Фото та відео
 
-- [Демонстрація роботи частотоміра](https://github.com/ivankoreniev-source/digit-exam/releases/download/frequency-meter-videos/Demo.mp4) (1 хв 50 с)
-- [Пояснення принципу роботи та перевірка на макеті](https://github.com/ivankoreniev-source/digit-exam/releases/download/frequency-meter-videos/Explanation.mp4) (5 хв 31 с)
+- [Демонстрація роботи частотоміра](https://drive.google.com/file/d/14ddRLmG9O7-EJyWqG0nJDo6apaIOU9qf/view?usp=sharing) (1 хв 50 с)
+- [Пояснення принципу роботи та перевірка на макеті](https://drive.google.com/file/d/1eFKumSJtVIAIVJz1gV8F8GjlQcCV63Kj/view?usp=sharing) (5 хв 31 с)
 
 <img src="media/Top.png" width="420" alt="Макет частотоміра з Arduino Uno, вигляд зверху">
 

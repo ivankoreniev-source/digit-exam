@@ -25,12 +25,12 @@
 
 ![Графік для 2500 Гц](Plot2500.png)
 
-Кадр із [пояснення роботи](https://github.com/ivankoreniev-source/digit-exam/releases/download/frequency-meter-videos/Explanation.mp4) на 5 хв 23 с.
+Кадр із [пояснення роботи](https://drive.google.com/file/d/1eFKumSJtVIAIVJz1gV8F8GjlQcCV63Kj/view?usp=sharing) на 5 хв 23 с.
 
 ### Задано 12 500 Гц
 
 ![Графік для 12 500 Гц](Plot12500.png)
 
-Кадр із [демонстрації](https://github.com/ivankoreniev-source/digit-exam/releases/download/frequency-meter-videos/Demo.mp4) на 1 хв 45 с. У режимі ×10 табло показує частоту в кілогерцах із кроком 0,01 кГц. Arduino далі показує вхідну частоту в герцах.
+Кадр із [демонстрації](https://drive.google.com/file/d/14ddRLmG9O7-EJyWqG0nJDo6apaIOU9qf/view?usp=sharing) на 1 хв 45 с. У режимі ×10 табло показує частоту в кілогерцах із кроком 0,01 кГц. Arduino далі показує вхідну частоту в герцах.
 
 Обидва записи зроблено зі сталою заданою частотою, тому лінії майже горизонтальні.

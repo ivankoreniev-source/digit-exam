@@ -39,6 +39,7 @@
 - [Проєкт KiCad](kicad/frequency_counter.kicad_pro)
 - [Принципова схема](kicad/frequency_counter.kicad_sch)
 - [Схема у PDF](kicad/frequency_counter.pdf)
+- [Друкована плата (PCB)](kicad/frequency_counter.kicad_pcb)
 - [Бібліотека символів](kicad/Meter.kicad_sym)
 - [Таблиця бібліотек](kicad/sym-lib-table)
 - [Перелік компонентів (BOM)](kicad/bom/bom.csv)
